@@ -1,4 +1,4 @@
-# trying_to_learn_python
+# Learning Python
 
 I switched my major to computer science. My first class is intro to python in March. 
 Lets see how this goes.
